@@ -8,16 +8,6 @@ Deploy automated archers across the Moonlit Ridge, unleash devastating killstrea
 ![Pygame](https://img.shields.io/badge/Pygame-2.x-green)
 ![License](https://img.shields.io/badge/License-Apache%202.0-lightgrey)
 
----
-
-## 📸 Screenshots
-
-> _Add your screenshots here, for example:_
->
-> `![Main menu](assets/images/menu.png)`
-> `![Gameplay](assets/images/gameplay.png)`
-
----
 
 ## ✨ Features
 
